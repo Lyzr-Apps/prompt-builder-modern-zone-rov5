@@ -1,0 +1,15 @@
+{
+  "agent_name": "Design QA Agent",
+  "agent_id": "6999ee44cc3835ec2882f1cd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "improved_html_code": "string",
+    "quality_score": "number",
+    "improvements": ["string"],
+    "accessibility_fixes": ["string"],
+    "responsiveness_verified": "boolean",
+    "design_feedback": "string"
+  }
+}

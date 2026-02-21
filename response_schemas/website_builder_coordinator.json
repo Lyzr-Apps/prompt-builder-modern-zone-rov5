@@ -1,0 +1,17 @@
+{
+  "agent_name": "Website Builder Coordinator",
+  "agent_id": "6999ee9cfb33449221e80719",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "final_html_code": "string",
+    "quality_score": "number",
+    "site_title": "string",
+    "website_type": "string",
+    "sections_generated": ["string"],
+    "improvements_made": ["string"],
+    "design_feedback": "string",
+    "accessibility_status": "string"
+  }
+}

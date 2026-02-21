@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "Website Builder Coordinator": {
+      "agent_id": "6999ee9cfb33449221e80719",
+      "is_manager": true
+    },
+    "Requirements Architect Agent": {
+      "agent_id": "6999ee88cc3835ec2882f1e5",
+      "is_manager": false
+    },
+    "Code Generation Agent": {
+      "agent_id": "6999ee88cd190bcddb642648",
+      "is_manager": false
+    },
+    "Design QA Agent": {
+      "agent_id": "6999ee44cc3835ec2882f1cd",
+      "is_manager": false
+    }
+  }
+}

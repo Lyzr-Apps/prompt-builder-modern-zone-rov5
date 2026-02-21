@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Prompt + Website Type",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Website Builder Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6999ee9cfb33449221e80719"
+    },
+    {
+      "id": "requirements_agent",
+      "type": "Agent",
+      "label": "Requirements Architect Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999ee88cc3835ec2882f1e5"
+    },
+    {
+      "id": "codegen_agent",
+      "type": "Agent",
+      "label": "Code Generation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999ee88cd190bcddb642648"
+    },
+    {
+      "id": "qa_agent",
+      "type": "Agent",
+      "label": "Design QA Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999ee44cc3835ec2882f1cd"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Website",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "requirements_agent" },
+    { "source": "manager_agent", "target": "codegen_agent" },
+    { "source": "manager_agent", "target": "qa_agent" },
+    { "source": "manager_agent", "target": "output_node" }
+  ]
+}

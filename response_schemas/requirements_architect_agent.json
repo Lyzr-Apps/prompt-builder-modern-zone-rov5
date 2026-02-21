@@ -1,0 +1,33 @@
+{
+  "agent_name": "Requirements Architect Agent",
+  "agent_id": "6999ee88cc3835ec2882f1e5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "website_type": "string",
+    "site_title": "string",
+    "design_style": "string",
+    "color_scheme": {
+      "primary": "string",
+      "secondary": "string",
+      "accent": "string",
+      "background": "string",
+      "text": "string"
+    },
+    "pages": [
+      {
+        "name": "string",
+        "sections": ["string"]
+      }
+    ],
+    "navigation_items": ["string"],
+    "components_needed": ["string"],
+    "content_suggestions": {
+      "headline": "string",
+      "subheadline": "string",
+      "cta_text": "string"
+    },
+    "special_requirements": ["string"]
+  }
+}

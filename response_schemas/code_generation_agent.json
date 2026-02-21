@@ -1,0 +1,15 @@
+{
+  "agent_name": "Code Generation Agent",
+  "agent_id": "6999ee88cd190bcddb642648",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "html_code": "string",
+    "includes_tailwind": "boolean",
+    "includes_javascript": "boolean",
+    "responsive": "boolean",
+    "sections_generated": ["string"],
+    "design_notes": "string"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "agent_name": "Website Builder Coordinator",
+  "agent_id": "6999ee9cfb33449221e80719",
+  "description": "Coordinates the website generation workflow \u2014 routes user prompt and website type to sub-agents, aggregates structured requirements with generated code and QA feedback into a final polished website output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "final_html_code": "string",
+    "quality_score": "number",
+    "site_title": "string",
+    "website_type": "string",
+    "sections_generated": [
+      "string"
+    ],
+    "improvements_made": [
+      "string"
+    ],
+    "design_feedback": "string",
+    "accessibility_status": "string"
+  },
+  "example_response": {
+    "final_html_code": "sample string",
+    "quality_score": 0,
+    "site_title": "sample string",
+    "website_type": "sample string",
+    "sections_generated": [
+      "sample string"
+    ],
+    "improvements_made": [
+      "sample string"
+    ],
+    "design_feedback": "sample string",
+    "accessibility_status": "sample string"
+  }
+}
